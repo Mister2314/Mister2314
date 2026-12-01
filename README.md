@@ -16,7 +16,7 @@
       <img src="https://media1.tenor.com/m/rCaIUO0MP-EAAAAC/mario-pixel-art.gif" width="100%" alt="Animated Mario pixel art">
       Previous README commit: 1fcac1e554d32e15ab1a08cbc43c99fdc15ab771
       -->
-      <img src="https://media1.tenor.com/m/dqMFSMVebLAAAAAC/frankt.gif" width="100%" alt="Frankt animation">
+      <a href="https://giphy.com/gifs/5Zesu5VPNGJlm"><img src="https://media0.giphy.com/media/5Zesu5VPNGJlm/giphy.gif" width="100%" alt="Profile animation via GIPHY"></a>
     </td>
   </tr>
 </table>
