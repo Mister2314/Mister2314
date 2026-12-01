@@ -12,7 +12,11 @@
       </p>
     </td>
     <td width="42%" align="center" valign="middle">
+      <!-- Previous GIF, kept for easy restoration:
       <img src="https://media1.tenor.com/m/rCaIUO0MP-EAAAAC/mario-pixel-art.gif" width="100%" alt="Animated Mario pixel art">
+      Previous README commit: 1fcac1e554d32e15ab1a08cbc43c99fdc15ab771
+      -->
+      <img src="https://media1.tenor.com/m/dqMFSMVebLAAAAAC/frankt.gif" width="100%" alt="Frankt animation">
     </td>
   </tr>
 </table>
