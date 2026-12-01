@@ -1,6 +1,6 @@
-<table>
+<table width="100%">
   <tr>
-    <td width="58%" valign="middle">
+    <td width="522" valign="middle">
       <p><sub>AI · IDEAS · EXPERIMENTS</sub></p>
       <h2>Xəyal Hüseynli</h2>
       <p>
@@ -11,7 +11,7 @@
         <a href="mailto:xeyalhuseynli06@gmail.com"><img src="assets/email-button.svg" alt="Email Xəyal at xeyalhuseynli06@gmail.com"></a>
       </p>
     </td>
-    <td width="42%" align="center" valign="middle">
+    <td width="378" align="center" valign="middle">
       <!-- Previous GIF, kept for easy restoration:
       <img src="https://media1.tenor.com/m/rCaIUO0MP-EAAAAC/mario-pixel-art.gif" width="100%" alt="Animated Mario pixel art">
       Previous README commit: 1fcac1e554d32e15ab1a08cbc43c99fdc15ab771
@@ -27,7 +27,7 @@ My focus is AI: exploring tools, testing ideas, and finding useful ways to work 
 
 I've completed an AI course and am continuing to learn through practical experiments.
 
-<table>
+<table width="100%">
   <tr>
     <th width="200" align="left">Focus</th>
     <th width="700" align="left">What that means</th>
@@ -48,7 +48,7 @@ I've completed an AI course and am continuing to learn through practical experim
 
 <br>
 
-<table>
+<table width="100%">
   <tr>
     <td width="900">
       <p><sub>PERSONAL PORTFOLIO</sub></p>
@@ -69,7 +69,7 @@ I've completed an AI course and am continuing to learn through practical experim
 
 My earlier background includes web development. These technologies are part of that background; my current focus is AI.
 
-<table>
+<table width="100%">
   <tr>
     <th width="200" align="left">Category</th>
     <th width="700" align="left">Technologies</th>
