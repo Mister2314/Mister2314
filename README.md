@@ -1,11 +1,12 @@
 <table>
   <tr>
     <td width="58%" valign="middle">
-      <p><sub>WELCOME TO MY GITHUB PROFILE</sub></p>
-      <h2>mister2314</h2>
+      <p><sub>AI · IDEAS · EXPERIMENTS</sub></p>
+      <h2>Xəyal Hüseynli</h2>
       <p>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=18&amp;pause=1000&amp;color=58A6FF&amp;width=360&amp;height=32&amp;lines=Welcome+to+my+Github+profile!;I+build+things+for+the+web" width="100%" alt="Welcome to my Github profile! I build things for the web.">
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=18&amp;pause=1500&amp;color=58A6FF&amp;width=360&amp;height=32&amp;lines=Exploring+AI.;Building+with+it." width="100%" alt="Exploring AI. Building with it.">
       </p>
+      <p>I usually start with one question.<br>It rarely stays one.</p>
       <p>
         <a href="mailto:xeyalhuseynli06@gmail.com"><img src="assets/email-button.svg" alt="Email Xəyal at xeyalhuseynli06@gmail.com"></a>
       </p>
@@ -16,14 +17,40 @@
   </tr>
 </table>
 
+### What I'm exploring
+
+My focus is AI: exploring tools, testing ideas, and finding useful ways to work with them. I'm interested in what happens after the impressive demo.
+
+I've completed an AI course and am continuing to learn through practical experiments.
+
+<table>
+  <tr>
+    <th width="200" align="left">Focus</th>
+    <th width="700" align="left">What that means</th>
+  </tr>
+  <tr>
+    <td><strong>AI tools</strong></td>
+    <td>Exploring what they can do, where they fall short, and when they're useful.</td>
+  </tr>
+  <tr>
+    <td><strong>Ideas into projects</strong></td>
+    <td>Using AI to try ideas, build things, and learn from the result.</td>
+  </tr>
+  <tr>
+    <td><strong>Everyday use</strong></td>
+    <td>Finding practical ways AI can help with learning and getting work done.</td>
+  </tr>
+</table>
+
 <br>
 
 <table>
   <tr>
     <td width="900">
-      <p><sub>LIVE SITE</sub></p>
-      <h3><a href="https://hypnosdev.vercel.app">hypnosdev.vercel.app</a></h3>
-      <p>Cinematic scroll-story portfolio.</p>
+      <p><sub>PERSONAL PORTFOLIO</sub></p>
+      <h3><a href="https://hypnosdev.vercel.app">A few of my worlds</a></h3>
+      <p>A personal portfolio shaped by film, music, and the questions I keep coming back to. Told through motion and scrolling.</p>
+      <p><em>Apparently, a short introduction needed chapters.</em></p>
       <p>
         <a href="https://hypnosdev.vercel.app"><img src="assets/portfolio-button.svg" alt="Visit portfolio"></a>
       </p>
@@ -33,7 +60,10 @@
 
 <br>
 
-### Technologies & tools
+<details>
+<summary><strong>Earlier web experience</strong></summary>
+
+My earlier background includes web development. These technologies are part of that background; my current focus is AI.
 
 <table>
   <tr>
@@ -57,3 +87,9 @@
     <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="24" height="24" alt="Git" align="center"> &nbsp; Git &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="24" height="24" alt="Figma" align="center"> &nbsp; Figma</td>
   </tr>
 </table>
+
+</details>
+
+### Say hello
+
+Have a project in mind, or a question worth discussing? [Say hello](mailto:xeyalhuseynli06@gmail.com).
